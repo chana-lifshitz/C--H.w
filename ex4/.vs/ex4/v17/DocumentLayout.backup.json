@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\c#\\ex4\\ex4\\q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|solutionrelative:ex4\\q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\c#\\ex4\\ex4\\q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|solutionrelative:ex4\\q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\c#\\ex4\\ex4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B1249E-ED19-44BD-9D30-EEAE00FEBD38}|ex4\\ex4.csproj|solutionrelative:ex4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Q3.cs",
+              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Q3.cs",
+              "RelativeDocumentMoniker": "ex4\\Q3.cs",
+              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Q3.cs",
+              "RelativeToolTip": "ex4\\Q3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T11:17:47.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q4.cs",
+              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Q4.cs",
+              "RelativeDocumentMoniker": "ex4\\Q4.cs",
+              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Q4.cs",
+              "RelativeToolTip": "ex4\\Q4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T11:30:14.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Program.cs",
+              "RelativeDocumentMoniker": "ex4\\Program.cs",
+              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Desktop\\\u05DE\u05DB\u05DC\u05DC\u05D4\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05DE\u05D5\u05E0\u05D7\u05D4 \u05E2\u05E6\u05DE\u05D9\u05DD\\C#\\ex4\\ex4\\Program.cs",
+              "RelativeToolTip": "ex4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T11:15:26.339Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
